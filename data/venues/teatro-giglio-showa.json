@@ -1,0 +1,24 @@
+{
+  "id": "teatro-giglio-showa",
+  "name_zh": "Teatro Giglio 昭和",
+  "name_jp": "テアトロ・ジーリオ・ショウワ",
+  "name_romaji": "Teatro Giglio Showa",
+  "prefecture": "kanagawa",
+  "city": "川崎市麻生区",
+  "aliases": [
+    "昭和音楽大学テアトロ・ジーリオ・ショウワ",
+    "Teatro Giglio Showa",
+    "テアトロ・ジーリオ・ショーワ",
+    "昭和音楽大学"
+  ],
+  "subMaps": [
+    {
+      "id": "default",
+      "label_zh": "全场",
+      "label_jp": "全体",
+      "imageUrl": "/seatmaps/teatro-giglio-showa/default.webp",
+      "width": 1472,
+      "height": 2048
+    }
+  ]
+}

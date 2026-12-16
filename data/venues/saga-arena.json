@@ -1,0 +1,23 @@
+{
+  "id": "saga-arena",
+  "name_zh": "SAGA Arena",
+  "name_jp": "SAGAアリーナ",
+  "name_romaji": "SAGA Arena",
+  "prefecture": "saga",
+  "city": "佐賀市",
+  "aliases": [
+    "SAGAアリーナ",
+    "佐賀アリーナ",
+    "SAGAサンライズパーク"
+  ],
+  "subMaps": [
+    {
+      "id": "default",
+      "label_zh": "全场",
+      "label_jp": "全体",
+      "imageUrl": "/seatmaps/saga-arena/default.webp",
+      "width": 2048,
+      "height": 2048
+    }
+  ]
+}

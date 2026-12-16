@@ -1,0 +1,24 @@
+{
+  "id": "osaka-shochikuza",
+  "name_zh": "大阪松竹座",
+  "name_jp": "大阪松竹座",
+  "name_romaji": "Osaka Shochikuza",
+  "prefecture": "osaka",
+  "city": "大阪市中央区",
+  "aliases": [
+    "松竹座",
+    "Osaka Shochikuza",
+    "Osaka Shochikuza Theatre",
+    "Shochikuza"
+  ],
+  "subMaps": [
+    {
+      "id": "default",
+      "label_zh": "全场",
+      "label_jp": "全体",
+      "imageUrl": "/seatmaps/osaka-shochikuza/default.webp",
+      "width": 1240,
+      "height": 1754
+    }
+  ]
+}

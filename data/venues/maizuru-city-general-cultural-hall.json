@@ -1,0 +1,24 @@
+{
+  "id": "maizuru-city-general-cultural-hall",
+  "name_zh": "舞鹤市综合文化会馆",
+  "name_jp": "舞鶴市総合文化会館",
+  "name_romaji": "Maizuru City General Cultural Hall",
+  "prefecture": "kyoto",
+  "city": "舞鶴市",
+  "aliases": [
+    "Maizuru City General Cultural Hall",
+    "舞鶴市総合文化会館 大ホール",
+    "舞鶴東コミュニティセンター",
+    "舞鹤市综合文化会馆 大厅"
+  ],
+  "subMaps": [
+    {
+      "id": "large",
+      "label_zh": "大厅",
+      "label_jp": "大ホール",
+      "imageUrl": "/seatmaps/maizuru-city-general-cultural-hall/large.webp",
+      "width": 1609,
+      "height": 2048
+    }
+  ]
+}
