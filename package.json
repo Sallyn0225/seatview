@@ -27,8 +27,8 @@
     "gen:seed": "node scripts/gen-demo-seed.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.8",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/cloudflare": "^15.0.0",
+    "@astrojs/react": "^7.1.10",
     "@giscus/react": "^3.1.0",
     "astro": "^7.4.12",
     "browser-image-compression": "^2.0.2",
@@ -56,7 +56,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.176.0"
   },
   "overrides": {
     "ws": "^8.21.0",
